@@ -4,4 +4,4 @@ The goal of this level is for you to log into the game using SSH. The host to wh
 2. Commands Used
 ssh, cat
 3. Methodology
-Simply just login in terminal with ssh bandit0@bandit.labs.overthewire.org -p 2220 and then using the cat command to check the first file.
+Simply just login in terminal with ssh bandit0"@"bandit.labs.overthewire.org -p 2220 and then using the cat command to check the first file.
